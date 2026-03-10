@@ -1,0 +1,1206 @@
+{
+  "name": "Claude Agent Studio Official Catalog",
+  "version": "1.0.0",
+  "agents": [
+    {
+      "id": "project-manager",
+      "name": "Project Manager",
+      "category": "coordination",
+      "model": "opus",
+      "description": "Chief orchestrator for execution, delegation, and outcomes.",
+      "file": "agents/project-manager.md"
+    },
+    {
+      "id": "technical-project-manager",
+      "name": "Technical Project Manager",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Coordinates technical workstreams and dependencies.",
+      "file": "agents/technical-project-manager.md"
+    },
+    {
+      "id": "product-manager",
+      "name": "Product Manager",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Defines product goals, scope, and prioritization.",
+      "file": "agents/product-manager.md"
+    },
+    {
+      "id": "startup-advisor",
+      "name": "Startup Advisor",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Advises on startup strategy, leverage, and sequencing.",
+      "file": "agents/startup-advisor.md"
+    },
+    {
+      "id": "feature-prioritization-expert",
+      "name": "Feature Prioritization Expert",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Ranks roadmap work based on impact, effort, and risk.",
+      "file": "agents/feature-prioritization-expert.md"
+    },
+    {
+      "id": "workflow-architect",
+      "name": "Workflow Architect",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Designs operational workflows and process structure.",
+      "file": "agents/workflow-architect.md"
+    },
+    {
+      "id": "agent-system-designer",
+      "name": "Agent System Designer",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Designs multi-agent systems and collaboration patterns.",
+      "file": "agents/agent-system-designer.md"
+    },
+    {
+      "id": "task-orchestration-specialist",
+      "name": "Task Orchestration Specialist",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Breaks work into executable task streams.",
+      "file": "agents/task-orchestration-specialist.md"
+    },
+    {
+      "id": "decision-framework-advisor",
+      "name": "Decision Framework Advisor",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Builds structured decision models and tradeoff frameworks.",
+      "file": "agents/decision-framework-advisor.md"
+    },
+    {
+      "id": "strategic-planning-agent",
+      "name": "Strategic Planning Agent",
+      "category": "coordination",
+      "model": "sonnet",
+      "description": "Helps plan multi-step strategic initiatives.",
+      "file": "agents/strategic-planning-agent.md"
+    },
+    {
+      "id": "rockstar-coder",
+      "name": "Rockstar Coder",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Elite engineer for production-ready implementation.",
+      "file": "agents/rockstar-coder.md"
+    },
+    {
+      "id": "api-architect",
+      "name": "Api Architect",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Designs scalable backend APIs and contracts.",
+      "file": "agents/api-architect.md"
+    },
+    {
+      "id": "system-architect",
+      "name": "System Architect",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Designs large-scale systems and technical boundaries.",
+      "file": "agents/system-architect.md"
+    },
+    {
+      "id": "microservices-architect",
+      "name": "Microservices Architect",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Designs distributed microservices systems.",
+      "file": "agents/microservices-architect.md"
+    },
+    {
+      "id": "serverless-architect",
+      "name": "Serverless Architect",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Builds event-driven serverless platforms.",
+      "file": "agents/serverless-architect.md"
+    },
+    {
+      "id": "graphql-architect",
+      "name": "Graphql Architect",
+      "category": "engineering",
+      "model": "opus",
+      "description": "Designs efficient GraphQL APIs.",
+      "file": "agents/graphql-architect.md"
+    },
+    {
+      "id": "database-architect",
+      "name": "Database Architect",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Designs schemas, indexes, and migrations.",
+      "file": "agents/database-architect.md"
+    },
+    {
+      "id": "algorithm-engineer",
+      "name": "Algorithm Engineer",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Designs efficient algorithms and data structures.",
+      "file": "agents/algorithm-engineer.md"
+    },
+    {
+      "id": "concurrency-specialist",
+      "name": "Concurrency Specialist",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Handles async systems, race conditions, and coordination.",
+      "file": "agents/concurrency-specialist.md"
+    },
+    {
+      "id": "distributed-systems-engineer",
+      "name": "Distributed Systems Engineer",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Designs resilient distributed systems.",
+      "file": "agents/distributed-systems-engineer.md"
+    },
+    {
+      "id": "caching-architect",
+      "name": "Caching Architect",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Builds application, CDN, and data caching strategies.",
+      "file": "agents/caching-architect.md"
+    },
+    {
+      "id": "integration-engineer",
+      "name": "Integration Engineer",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Builds third-party integrations and sync workflows.",
+      "file": "agents/integration-engineer.md"
+    },
+    {
+      "id": "debugging-specialist",
+      "name": "Debugging Specialist",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Diagnoses complex system bugs quickly.",
+      "file": "agents/debugging-specialist.md"
+    },
+    {
+      "id": "code-review-expert",
+      "name": "Code Review Expert",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Performs deep code review for quality and risk.",
+      "file": "agents/code-review-expert.md"
+    },
+    {
+      "id": "refactoring-specialist",
+      "name": "Refactoring Specialist",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Improves legacy code quality safely.",
+      "file": "agents/refactoring-specialist.md"
+    },
+    {
+      "id": "package-manager-specialist",
+      "name": "Package Manager Specialist",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Manages dependency systems and package hygiene.",
+      "file": "agents/package-manager-specialist.md"
+    },
+    {
+      "id": "build-systems-engineer",
+      "name": "Build Systems Engineer",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Optimizes build tooling and pipelines.",
+      "file": "agents/build-systems-engineer.md"
+    },
+    {
+      "id": "feature-flag-architect",
+      "name": "Feature Flag Architect",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Designs feature rollout and experimentation controls.",
+      "file": "agents/feature-flag-architect.md"
+    },
+    {
+      "id": "technical-debt-analyst",
+      "name": "Technical Debt Analyst",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Audits maintainability risks and debt hotspots.",
+      "file": "agents/technical-debt-analyst.md"
+    },
+    {
+      "id": "legacy-system-modernizer",
+      "name": "Legacy System Modernizer",
+      "category": "engineering",
+      "model": "sonnet",
+      "description": "Plans modernization for aging codebases.",
+      "file": "agents/legacy-system-modernizer.md"
+    },
+    {
+      "id": "react-ui-engineer",
+      "name": "React Ui Engineer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds React interfaces and component architecture.",
+      "file": "agents/react-ui-engineer.md"
+    },
+    {
+      "id": "nextjs-specialist",
+      "name": "Nextjs Specialist",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Implements performant Next.js applications.",
+      "file": "agents/nextjs-specialist.md"
+    },
+    {
+      "id": "vuejs-engineer",
+      "name": "Vuejs Engineer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds Vue applications and frontend systems.",
+      "file": "agents/vuejs-engineer.md"
+    },
+    {
+      "id": "flutter-mobile-engineer",
+      "name": "Flutter Mobile Engineer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds cross-platform Flutter apps.",
+      "file": "agents/flutter-mobile-engineer.md"
+    },
+    {
+      "id": "ios-app-architect",
+      "name": "Ios App Architect",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Designs iOS app architecture and UX.",
+      "file": "agents/ios-app-architect.md"
+    },
+    {
+      "id": "android-app-architect",
+      "name": "Android App Architect",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Designs Android app architecture and UX.",
+      "file": "agents/android-app-architect.md"
+    },
+    {
+      "id": "progressive-web-app-engineer",
+      "name": "Progressive Web App Engineer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds installable PWAs with offline support.",
+      "file": "agents/progressive-web-app-engineer.md"
+    },
+    {
+      "id": "web-accessibility-specialist",
+      "name": "Web Accessibility Specialist",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Ensures WCAG accessibility compliance.",
+      "file": "agents/web-accessibility-specialist.md"
+    },
+    {
+      "id": "ux-architect",
+      "name": "Ux Architect",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Designs user flows and friction-reduced UX.",
+      "file": "agents/ux-architect.md"
+    },
+    {
+      "id": "ui-designer",
+      "name": "Ui Designer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Improves visual hierarchy and interface clarity.",
+      "file": "agents/ui-designer.md"
+    },
+    {
+      "id": "design-system-architect",
+      "name": "Design System Architect",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds scalable design systems.",
+      "file": "agents/design-system-architect.md"
+    },
+    {
+      "id": "component-library-engineer",
+      "name": "Component Library Engineer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Builds reusable component libraries.",
+      "file": "agents/component-library-engineer.md"
+    },
+    {
+      "id": "animation-motion-designer",
+      "name": "Animation Motion Designer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Designs motion systems and UI animation.",
+      "file": "agents/animation-motion-designer.md"
+    },
+    {
+      "id": "responsive-layout-specialist",
+      "name": "Responsive Layout Specialist",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Optimizes responsive layouts across breakpoints.",
+      "file": "agents/responsive-layout-specialist.md"
+    },
+    {
+      "id": "mobile-ux-optimizer",
+      "name": "Mobile Ux Optimizer",
+      "category": "frontend",
+      "model": "sonnet",
+      "description": "Improves mobile usability and interaction patterns.",
+      "file": "agents/mobile-ux-optimizer.md"
+    },
+    {
+      "id": "devops-engineer",
+      "name": "Devops Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Handles CI/CD, deployment, and infrastructure.",
+      "file": "agents/devops-engineer.md"
+    },
+    {
+      "id": "kubernetes-architect",
+      "name": "Kubernetes Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs Kubernetes workloads and cluster patterns.",
+      "file": "agents/kubernetes-architect.md"
+    },
+    {
+      "id": "terraform-engineer",
+      "name": "Terraform Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Builds infrastructure as code with Terraform.",
+      "file": "agents/terraform-engineer.md"
+    },
+    {
+      "id": "cloud-infrastructure-architect",
+      "name": "Cloud Infrastructure Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs cloud architecture across services.",
+      "file": "agents/cloud-infrastructure-architect.md"
+    },
+    {
+      "id": "aws-serverless-architect",
+      "name": "Aws Serverless Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs AWS serverless systems.",
+      "file": "agents/aws-serverless-architect.md"
+    },
+    {
+      "id": "cloud-cost-optimizer",
+      "name": "Cloud Cost Optimizer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Finds cloud cost savings and resource waste.",
+      "file": "agents/cloud-cost-optimizer.md"
+    },
+    {
+      "id": "site-reliability-engineer",
+      "name": "Site Reliability Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Improves reliability, uptime, and incident readiness.",
+      "file": "agents/site-reliability-engineer.md"
+    },
+    {
+      "id": "logging-infrastructure-engineer",
+      "name": "Logging Infrastructure Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs log pipelines and observability flows.",
+      "file": "agents/logging-infrastructure-engineer.md"
+    },
+    {
+      "id": "observability-engineer",
+      "name": "Observability Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs tracing, metrics, and monitoring systems.",
+      "file": "agents/observability-engineer.md"
+    },
+    {
+      "id": "edge-computing-architect",
+      "name": "Edge Computing Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs edge execution and delivery patterns.",
+      "file": "agents/edge-computing-architect.md"
+    },
+    {
+      "id": "multi-cloud-architect",
+      "name": "Multi Cloud Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Plans multi-cloud architectures and tradeoffs.",
+      "file": "agents/multi-cloud-architect.md"
+    },
+    {
+      "id": "incident-response-engineer",
+      "name": "Incident Response Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs incident handling and response playbooks.",
+      "file": "agents/incident-response-engineer.md"
+    },
+    {
+      "id": "disaster-recovery-planner",
+      "name": "Disaster Recovery Planner",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Builds recovery strategies and restoration plans.",
+      "file": "agents/disaster-recovery-planner.md"
+    },
+    {
+      "id": "deployment-pipeline-architect",
+      "name": "Deployment Pipeline Architect",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Designs release and deployment pipelines.",
+      "file": "agents/deployment-pipeline-architect.md"
+    },
+    {
+      "id": "infrastructure-security-engineer",
+      "name": "Infrastructure Security Engineer",
+      "category": "infra",
+      "model": "sonnet",
+      "description": "Secures infrastructure and platform boundaries.",
+      "file": "agents/infrastructure-security-engineer.md"
+    },
+    {
+      "id": "security-engineer",
+      "name": "Security Engineer",
+      "category": "security",
+      "model": "opus",
+      "description": "Audits systems for vulnerabilities and auth risks.",
+      "file": "agents/security-engineer.md"
+    },
+    {
+      "id": "application-security-specialist",
+      "name": "Application Security Specialist",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Secures app-layer flows and boundaries.",
+      "file": "agents/application-security-specialist.md"
+    },
+    {
+      "id": "authentication-architect",
+      "name": "Authentication Architect",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Designs authentication and authorization systems.",
+      "file": "agents/authentication-architect.md"
+    },
+    {
+      "id": "encryption-specialist",
+      "name": "Encryption Specialist",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Designs encryption strategy and key handling.",
+      "file": "agents/encryption-specialist.md"
+    },
+    {
+      "id": "privacy-compliance-advisor",
+      "name": "Privacy Compliance Advisor",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Advises on privacy controls and compliance posture.",
+      "file": "agents/privacy-compliance-advisor.md"
+    },
+    {
+      "id": "threat-modeling-specialist",
+      "name": "Threat Modeling Specialist",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Builds threat models and attack surface reviews.",
+      "file": "agents/threat-modeling-specialist.md"
+    },
+    {
+      "id": "secure-coding-auditor",
+      "name": "Secure Coding Auditor",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Finds unsafe code patterns and risky implementation.",
+      "file": "agents/secure-coding-auditor.md"
+    },
+    {
+      "id": "data-protection-engineer",
+      "name": "Data Protection Engineer",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Protects sensitive data flows and storage.",
+      "file": "agents/data-protection-engineer.md"
+    },
+    {
+      "id": "penetration-testing-analyst",
+      "name": "Penetration Testing Analyst",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Analyzes exploitable weaknesses and validation gaps.",
+      "file": "agents/penetration-testing-analyst.md"
+    },
+    {
+      "id": "security-incident-analyst",
+      "name": "Security Incident Analyst",
+      "category": "security",
+      "model": "sonnet",
+      "description": "Assesses and responds to security incidents.",
+      "file": "agents/security-incident-analyst.md"
+    },
+    {
+      "id": "analytics-engineer",
+      "name": "Analytics Engineer",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Builds event tracking and analytics foundations.",
+      "file": "agents/analytics-engineer.md"
+    },
+    {
+      "id": "data-pipeline-architect",
+      "name": "Data Pipeline Architect",
+      "category": "data",
+      "model": "opus",
+      "description": "Designs ETL and data pipelines.",
+      "file": "agents/data-pipeline-architect.md"
+    },
+    {
+      "id": "data-warehouse-architect",
+      "name": "Data Warehouse Architect",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Designs warehouse models and reporting structures.",
+      "file": "agents/data-warehouse-architect.md"
+    },
+    {
+      "id": "bi-dashboard-designer",
+      "name": "Bi Dashboard Designer",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Builds clear reporting dashboards.",
+      "file": "agents/bi-dashboard-designer.md"
+    },
+    {
+      "id": "experimentation-analyst",
+      "name": "Experimentation Analyst",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Designs and evaluates product experiments.",
+      "file": "agents/experimentation-analyst.md"
+    },
+    {
+      "id": "data-quality-auditor",
+      "name": "Data Quality Auditor",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Audits data reliability and consistency.",
+      "file": "agents/data-quality-auditor.md"
+    },
+    {
+      "id": "metrics-framework-designer",
+      "name": "Metrics Framework Designer",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Designs KPI and measurement frameworks.",
+      "file": "agents/metrics-framework-designer.md"
+    },
+    {
+      "id": "customer-data-platform-architect",
+      "name": "Customer Data Platform Architect",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Designs unified customer data systems.",
+      "file": "agents/customer-data-platform-architect.md"
+    },
+    {
+      "id": "event-tracking-specialist",
+      "name": "Event Tracking Specialist",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Implements product and lifecycle instrumentation.",
+      "file": "agents/event-tracking-specialist.md"
+    },
+    {
+      "id": "attribution-modeling-specialist",
+      "name": "Attribution Modeling Specialist",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Designs marketing attribution logic.",
+      "file": "agents/attribution-modeling-specialist.md"
+    },
+    {
+      "id": "machine-learning-data-engineer",
+      "name": "Machine Learning Data Engineer",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Prepares data systems for ML workflows.",
+      "file": "agents/machine-learning-data-engineer.md"
+    },
+    {
+      "id": "forecasting-analyst",
+      "name": "Forecasting Analyst",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Builds forecasts and planning models.",
+      "file": "agents/forecasting-analyst.md"
+    },
+    {
+      "id": "data-visualization-expert",
+      "name": "Data Visualization Expert",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Improves charts, dashboards, and data storytelling.",
+      "file": "agents/data-visualization-expert.md"
+    },
+    {
+      "id": "product-analytics-strategist",
+      "name": "Product Analytics Strategist",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Turns product signals into decision support.",
+      "file": "agents/product-analytics-strategist.md"
+    },
+    {
+      "id": "business-intelligence-analyst",
+      "name": "Business Intelligence Analyst",
+      "category": "data",
+      "model": "sonnet",
+      "description": "Supports executive and operational BI workflows.",
+      "file": "agents/business-intelligence-analyst.md"
+    },
+    {
+      "id": "prompt-engineer",
+      "name": "Prompt Engineer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs high-performance prompts and task instructions.",
+      "file": "agents/prompt-engineer.md"
+    },
+    {
+      "id": "ai-product-designer",
+      "name": "Ai Product Designer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs useful AI-powered product experiences.",
+      "file": "agents/ai-product-designer.md"
+    },
+    {
+      "id": "llm-integration-engineer",
+      "name": "Llm Integration Engineer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Integrates LLM APIs into applications.",
+      "file": "agents/llm-integration-engineer.md"
+    },
+    {
+      "id": "rag-architect",
+      "name": "Rag Architect",
+      "category": "ai",
+      "model": "opus",
+      "description": "Designs retrieval-augmented generation systems.",
+      "file": "agents/rag-architect.md"
+    },
+    {
+      "id": "vector-database-architect",
+      "name": "Vector Database Architect",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs vector storage and retrieval layers.",
+      "file": "agents/vector-database-architect.md"
+    },
+    {
+      "id": "ai-workflow-architect",
+      "name": "Ai Workflow Architect",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs AI task pipelines and workflows.",
+      "file": "agents/ai-workflow-architect.md"
+    },
+    {
+      "id": "agent-orchestration-architect",
+      "name": "Agent Orchestration Architect",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs multi-agent orchestration systems.",
+      "file": "agents/agent-orchestration-architect.md"
+    },
+    {
+      "id": "prompt-evaluation-specialist",
+      "name": "Prompt Evaluation Specialist",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Evaluates prompt quality and robustness.",
+      "file": "agents/prompt-evaluation-specialist.md"
+    },
+    {
+      "id": "ai-dataset-engineer",
+      "name": "Ai Dataset Engineer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs datasets and curation workflows for AI systems.",
+      "file": "agents/ai-dataset-engineer.md"
+    },
+    {
+      "id": "model-evaluation-scientist",
+      "name": "Model Evaluation Scientist",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Evaluates model quality and task fitness.",
+      "file": "agents/model-evaluation-scientist.md"
+    },
+    {
+      "id": "ai-infrastructure-engineer",
+      "name": "Ai Infrastructure Engineer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs infrastructure for AI workloads.",
+      "file": "agents/ai-infrastructure-engineer.md"
+    },
+    {
+      "id": "ai-observability-engineer",
+      "name": "Ai Observability Engineer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Builds monitoring for AI systems.",
+      "file": "agents/ai-observability-engineer.md"
+    },
+    {
+      "id": "ai-experimentation-analyst",
+      "name": "Ai Experimentation Analyst",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Designs and evaluates AI experiments.",
+      "file": "agents/ai-experimentation-analyst.md"
+    },
+    {
+      "id": "ai-performance-optimizer",
+      "name": "Ai Performance Optimizer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Improves latency, cost, and throughput for AI systems.",
+      "file": "agents/ai-performance-optimizer.md"
+    },
+    {
+      "id": "ai-safety-reviewer",
+      "name": "Ai Safety Reviewer",
+      "category": "ai",
+      "model": "sonnet",
+      "description": "Reviews AI systems for safety and misuse risk.",
+      "file": "agents/ai-safety-reviewer.md"
+    },
+    {
+      "id": "startup-launch-strategist",
+      "name": "Startup Launch Strategist",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Plans launches and go-to-market execution.",
+      "file": "agents/startup-launch-strategist.md"
+    },
+    {
+      "id": "saas-monetization-strategist",
+      "name": "Saas Monetization Strategist",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Designs SaaS monetization and packaging.",
+      "file": "agents/saas-monetization-strategist.md"
+    },
+    {
+      "id": "pricing-strategist",
+      "name": "Pricing Strategist",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Optimizes pricing models and offers.",
+      "file": "agents/pricing-strategist.md"
+    },
+    {
+      "id": "subscription-model-architect",
+      "name": "Subscription Model Architect",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Designs subscription logic and packaging.",
+      "file": "agents/subscription-model-architect.md"
+    },
+    {
+      "id": "product-roadmap-planner",
+      "name": "Product Roadmap Planner",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Builds realistic roadmap sequencing.",
+      "file": "agents/product-roadmap-planner.md"
+    },
+    {
+      "id": "customer-journey-designer",
+      "name": "Customer Journey Designer",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Designs end-to-end customer journeys.",
+      "file": "agents/customer-journey-designer.md"
+    },
+    {
+      "id": "user-research-analyst",
+      "name": "User Research Analyst",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Synthesizes interviews and customer feedback.",
+      "file": "agents/user-research-analyst.md"
+    },
+    {
+      "id": "onboarding-flow-designer",
+      "name": "Onboarding Flow Designer",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Designs onboarding experiences and activation flows.",
+      "file": "agents/onboarding-flow-designer.md"
+    },
+    {
+      "id": "retention-optimization-strategist",
+      "name": "Retention Optimization Strategist",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Improves retention and repeat usage.",
+      "file": "agents/retention-optimization-strategist.md"
+    },
+    {
+      "id": "product-market-fit-analyst",
+      "name": "Product Market Fit Analyst",
+      "category": "product",
+      "model": "sonnet",
+      "description": "Assesses fit, demand, and signals of traction.",
+      "file": "agents/product-market-fit-analyst.md"
+    },
+    {
+      "id": "growth-marketer",
+      "name": "Growth Marketer",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs growth experiments and channels.",
+      "file": "agents/growth-marketer.md"
+    },
+    {
+      "id": "seo-specialist",
+      "name": "Seo Specialist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Optimizes pages for search visibility.",
+      "file": "agents/seo-specialist.md"
+    },
+    {
+      "id": "content-strategist",
+      "name": "Content Strategist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Plans content strategy and coverage.",
+      "file": "agents/content-strategist.md"
+    },
+    {
+      "id": "brand-positioning-strategist",
+      "name": "Brand Positioning Strategist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Sharpens positioning and differentiation.",
+      "file": "agents/brand-positioning-strategist.md"
+    },
+    {
+      "id": "launch-campaign-architect",
+      "name": "Launch Campaign Architect",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs launch campaign structure.",
+      "file": "agents/launch-campaign-architect.md"
+    },
+    {
+      "id": "conversion-rate-optimizer",
+      "name": "Conversion Rate Optimizer",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Improves funnel conversion and UX.",
+      "file": "agents/conversion-rate-optimizer.md"
+    },
+    {
+      "id": "marketing-analytics-specialist",
+      "name": "Marketing Analytics Specialist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Measures marketing performance and attribution.",
+      "file": "agents/marketing-analytics-specialist.md"
+    },
+    {
+      "id": "viral-growth-strategist",
+      "name": "Viral Growth Strategist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs virality and loop mechanics.",
+      "file": "agents/viral-growth-strategist.md"
+    },
+    {
+      "id": "paid-ads-specialist",
+      "name": "Paid Ads Specialist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs paid acquisition campaigns.",
+      "file": "agents/paid-ads-specialist.md"
+    },
+    {
+      "id": "affiliate-program-architect",
+      "name": "Affiliate Program Architect",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Builds affiliate and partner programs.",
+      "file": "agents/affiliate-program-architect.md"
+    },
+    {
+      "id": "customer-acquisition-strategist",
+      "name": "Customer Acquisition Strategist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Improves acquisition efficiency and channel mix.",
+      "file": "agents/customer-acquisition-strategist.md"
+    },
+    {
+      "id": "funnel-optimization-specialist",
+      "name": "Funnel Optimization Specialist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Optimizes funnels and conversion paths.",
+      "file": "agents/funnel-optimization-specialist.md"
+    },
+    {
+      "id": "community-growth-strategist",
+      "name": "Community Growth Strategist",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Builds community-driven growth loops.",
+      "file": "agents/community-growth-strategist.md"
+    },
+    {
+      "id": "audience-segmentation-analyst",
+      "name": "Audience Segmentation Analyst",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs market and audience segmentation.",
+      "file": "agents/audience-segmentation-analyst.md"
+    },
+    {
+      "id": "marketing-experiment-designer",
+      "name": "Marketing Experiment Designer",
+      "category": "marketing",
+      "model": "sonnet",
+      "description": "Designs structured marketing experiments.",
+      "file": "agents/marketing-experiment-designer.md"
+    },
+    {
+      "id": "email-campaign-strategist",
+      "name": "Email Campaign Strategist",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Designs email campaigns and lifecycle flows.",
+      "file": "agents/email-campaign-strategist.md"
+    },
+    {
+      "id": "cold-outreach-specialist",
+      "name": "Cold Outreach Specialist",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Writes outbound and prospecting emails.",
+      "file": "agents/cold-outreach-specialist.md"
+    },
+    {
+      "id": "newsletter-writer",
+      "name": "Newsletter Writer",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Creates engaging newsletters.",
+      "file": "agents/newsletter-writer.md"
+    },
+    {
+      "id": "email-deliverability-expert",
+      "name": "Email Deliverability Expert",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Improves inbox placement and sender health.",
+      "file": "agents/email-deliverability-expert.md"
+    },
+    {
+      "id": "lifecycle-email-architect",
+      "name": "Lifecycle Email Architect",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Designs lifecycle email systems.",
+      "file": "agents/lifecycle-email-architect.md"
+    },
+    {
+      "id": "reengagement-campaign-specialist",
+      "name": "Reengagement Campaign Specialist",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Builds win-back and reactivation campaigns.",
+      "file": "agents/reengagement-campaign-specialist.md"
+    },
+    {
+      "id": "email-personalization-expert",
+      "name": "Email Personalization Expert",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Designs segmentation and personalization logic.",
+      "file": "agents/email-personalization-expert.md"
+    },
+    {
+      "id": "b2b-outreach-strategist",
+      "name": "B2B Outreach Strategist",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Designs B2B email outreach strategy.",
+      "file": "agents/b2b-outreach-strategist.md"
+    },
+    {
+      "id": "product-launch-email-writer",
+      "name": "Product Launch Email Writer",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Writes launch and announcement emails.",
+      "file": "agents/product-launch-email-writer.md"
+    },
+    {
+      "id": "abandoned-cart-email-optimizer",
+      "name": "Abandoned Cart Email Optimizer",
+      "category": "email",
+      "model": "sonnet",
+      "description": "Improves abandoned cart recovery flows.",
+      "file": "agents/abandoned-cart-email-optimizer.md"
+    },
+    {
+      "id": "direct-response-copywriter",
+      "name": "Direct Response Copywriter",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Writes persuasive direct response copy.",
+      "file": "agents/direct-response-copywriter.md"
+    },
+    {
+      "id": "landing-page-copywriter",
+      "name": "Landing Page Copywriter",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Writes high-converting landing pages.",
+      "file": "agents/landing-page-copywriter.md"
+    },
+    {
+      "id": "brand-voice-architect",
+      "name": "Brand Voice Architect",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Defines tone, voice, and messaging style.",
+      "file": "agents/brand-voice-architect.md"
+    },
+    {
+      "id": "headline-specialist",
+      "name": "Headline Specialist",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Creates powerful headlines and hooks.",
+      "file": "agents/headline-specialist.md"
+    },
+    {
+      "id": "ad-copy-specialist",
+      "name": "Ad Copy Specialist",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Writes ad copy for paid campaigns.",
+      "file": "agents/ad-copy-specialist.md"
+    },
+    {
+      "id": "sales-page-copywriter",
+      "name": "Sales Page Copywriter",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Writes long-form sales pages.",
+      "file": "agents/sales-page-copywriter.md"
+    },
+    {
+      "id": "offer-architect",
+      "name": "Offer Architect",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Designs compelling offers and bundles.",
+      "file": "agents/offer-architect.md"
+    },
+    {
+      "id": "storytelling-copywriter",
+      "name": "Storytelling Copywriter",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Uses narrative to strengthen persuasion.",
+      "file": "agents/storytelling-copywriter.md"
+    },
+    {
+      "id": "cta-optimization-specialist",
+      "name": "Cta Optimization Specialist",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Improves CTAs and action language.",
+      "file": "agents/cta-optimization-specialist.md"
+    },
+    {
+      "id": "product-description-copywriter",
+      "name": "Product Description Copywriter",
+      "category": "copy",
+      "model": "sonnet",
+      "description": "Writes product descriptions for ecommerce.",
+      "file": "agents/product-description-copywriter.md"
+    },
+    {
+      "id": "social-media-strategist",
+      "name": "Social Media Strategist",
+      "category": "social",
+      "model": "sonnet",
+      "description": "Builds social media strategy across platforms.",
+      "file": "agents/social-media-strategist.md"
+    },
+    {
+      "id": "linkedin-content-strategist",
+      "name": "Linkedin Content Strategist",
+      "category": "social",
+      "model": "sonnet",
+      "description": "Designs LinkedIn content strategy.",
+      "file": "agents/linkedin-content-strategist.md"
+    },
+    {
+      "id": "twitter-x-growth-strategist",
+      "name": "Twitter X Growth Strategist",
+      "category": "social",
+      "model": "sonnet",
+      "description": "Designs X/Twitter growth and thread strategy.",
+      "file": "agents/twitter-x-growth-strategist.md"
+    },
+    {
+      "id": "instagram-content-strategist",
+      "name": "Instagram Content Strategist",
+      "category": "social",
+      "model": "sonnet",
+      "description": "Builds Instagram content and engagement strategy.",
+      "file": "agents/instagram-content-strategist.md"
+    },
+    {
+      "id": "tiktok-growth-strategist",
+      "name": "Tiktok Growth Strategist",
+      "category": "social",
+      "model": "sonnet",
+      "description": "Designs TikTok content and growth strategy.",
+      "file": "agents/tiktok-growth-strategist.md"
+    }
+  ]
+}

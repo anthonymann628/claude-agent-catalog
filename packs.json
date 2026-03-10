@@ -1,0 +1,154 @@
+{
+  "packs": [
+    {
+      "id": "startup-builder-pack",
+      "name": "Startup Builder Pack",
+      "version": "1.0.0",
+      "description": "Core agents for launching and shaping a startup product.",
+      "rationale": "Helps founders plan, build, position, and sequence early product work.",
+      "agents": [
+        "project-manager",
+        "product-manager",
+        "startup-advisor",
+        "pricing-strategist",
+        "growth-marketer",
+        "landing-page-copywriter"
+      ]
+    },
+    {
+      "id": "ai-builder-pack",
+      "name": "AI Builder Pack",
+      "version": "1.0.0",
+      "description": "Core agents for building AI-powered applications.",
+      "rationale": "Covers prompts, LLM integration, retrieval, and AI product design.",
+      "agents": [
+        "prompt-engineer",
+        "ai-product-designer",
+        "llm-integration-engineer",
+        "rag-architect",
+        "vector-database-architect",
+        "ai-safety-reviewer"
+      ]
+    },
+    {
+      "id": "devops-pack",
+      "name": "DevOps Pack",
+      "version": "1.0.0",
+      "description": "Core agents for deployment, reliability, and infrastructure.",
+      "rationale": "Supports build, deploy, reliability, and operations.",
+      "agents": [
+        "devops-engineer",
+        "terraform-engineer",
+        "site-reliability-engineer",
+        "observability-engineer",
+        "deployment-pipeline-architect",
+        "cloud-cost-optimizer"
+      ]
+    },
+    {
+      "id": "ecommerce-pack",
+      "name": "Ecommerce Pack",
+      "version": "1.0.0",
+      "description": "Agents for ecommerce growth, offers, lifecycle, and conversion.",
+      "rationale": "Supports product merchandising, email flows, and revenue optimization.",
+      "agents": [
+        "conversion-rate-optimizer",
+        "email-campaign-strategist",
+        "abandoned-cart-email-optimizer",
+        "product-description-copywriter",
+        "offer-architect",
+        "audience-segmentation-analyst"
+      ]
+    },
+    {
+      "id": "marketing-pack",
+      "name": "Marketing Pack",
+      "version": "1.0.0",
+      "description": "Core growth and messaging pack.",
+      "rationale": "Covers positioning, content, SEO, and experimentation.",
+      "agents": [
+        "growth-marketer",
+        "seo-specialist",
+        "content-strategist",
+        "brand-positioning-strategist",
+        "marketing-experiment-designer",
+        "headline-specialist"
+      ]
+    },
+    {
+      "id": "creator-pack",
+      "name": "Creator Pack",
+      "version": "1.0.0",
+      "description": "Agents for creators, social growth, and content repurposing.",
+      "rationale": "Useful for creators, agencies, and content-first startups.",
+      "agents": [
+        "social-media-strategist",
+        "linkedin-content-strategist",
+        "twitter-x-growth-strategist",
+        "instagram-content-strategist",
+        "tiktok-growth-strategist",
+        "newsletter-writer"
+      ]
+    },
+    {
+      "id": "product-pack",
+      "name": "Product Pack",
+      "version": "1.0.0",
+      "description": "Agents for roadmap, research, onboarding, and fit.",
+      "rationale": "Supports product planning and user-centered decision making.",
+      "agents": [
+        "product-manager",
+        "feature-prioritization-expert",
+        "user-research-analyst",
+        "onboarding-flow-designer",
+        "retention-optimization-strategist",
+        "product-market-fit-analyst"
+      ]
+    },
+    {
+      "id": "data-pack",
+      "name": "Data Pack",
+      "version": "1.0.0",
+      "description": "Agents for analytics, instrumentation, BI, and pipeline thinking.",
+      "rationale": "Useful for teams building reporting, analytics, and experimentation foundations.",
+      "agents": [
+        "analytics-engineer",
+        "data-pipeline-architect",
+        "bi-dashboard-designer",
+        "event-tracking-specialist",
+        "experimentation-analyst",
+        "data-quality-auditor"
+      ]
+    },
+    {
+      "id": "mobile-app-pack",
+      "name": "Mobile App Pack",
+      "version": "1.0.0",
+      "description": "Agents for building and refining mobile products.",
+      "rationale": "Supports Flutter, platform architecture, and mobile UX.",
+      "agents": [
+        "flutter-mobile-engineer",
+        "ios-app-architect",
+        "android-app-architect",
+        "mobile-ux-optimizer",
+        "responsive-layout-specialist",
+        "ui-designer"
+      ]
+    },
+    {
+      "id": "security-pack",
+      "name": "Security Pack",
+      "version": "1.0.0",
+      "description": "Agents for application, auth, privacy, and incident risk.",
+      "rationale": "Improves security posture and review quality across app and infra.",
+      "agents": [
+        "security-engineer",
+        "authentication-architect",
+        "secure-coding-auditor",
+        "threat-modeling-specialist",
+        "data-protection-engineer",
+        "security-incident-analyst"
+      ]
+    }
+  ]
+}
